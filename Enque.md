@@ -1,18 +1,20 @@
 ## Landing Page
 **URL:http://cse112oldproj.herokuapp.com
 
-**Purpose:** Give a quick introduction as to what RoboBetty is and convince people to sign up.
+**Purpose:** All the links to navigate the website.
 
-**Workflow:**
-* If user clicks "Start" button redirect to [Company Registration](#company-registration)
-    * (optional) If user entered their company name into textbox pass it along as POST data
+**Navigation:**
+* -Feature
+* -Testimonials
+* -Pricing
+* -Contact Us
 
 
 ## Login
-**URL:** /login
+**URL:** http://cse112oldproj.herokuapp.com/login
 
 ## Signup
-**URL:** /register
+**URL:** http://cse112oldproj.herokuapp.com//register
 
 **Purpose:** Allow a company to sign up for RoboBetty.
 
