@@ -1,7 +1,7 @@
 ## Landing Page
 **URL:http://cse112oldproj.herokuapp.com
 
-**Purpose:** All the links to navigate the website.
+**Purpose:** All the links to navigate / sign up / login
 
 **Navigation Bar:**
 * -Feature
