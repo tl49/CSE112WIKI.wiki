@@ -3,7 +3,7 @@
 
 **Purpose:** All the links to navigate the website.
 
-**Navigation:**
+**Navigation Bar:**
 * -Feature
 * -Testimonials
 * -Pricing
