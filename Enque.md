@@ -1,7 +1,5 @@
 ## Landing Page
-**URL:** /
-
-**Wireframe:** <http://cse112oldproj.herokuapp.com/>
+**URL:http://cse112oldproj.herokuapp.com
 
 **Purpose:** Give a quick introduction as to what RoboBetty is and convince people to sign up.
 
